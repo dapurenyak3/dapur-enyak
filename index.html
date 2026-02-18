@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maklin's Kitchen - Menu Lezat</title>
+    <style>
+        :root {
+            --primary: #d35400; /* Warna Orange Khas Makanan */
+            --dark: #2c3e50;
+            --light: #f9f9f9;
+        }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; background: var(--light); color: var(--dark); }
+        
+        /* Header */
+        header { background: white; padding: 20px; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,0.1); sticky; top: 0; z-index: 100; }
+        header h1 { margin: 0; color: var(--primary); font-size: 28px; }
+        header p { margin: 5px 0 0; font-style: italic; color: #7f8c8d; }
+
+        /* Menu Grid */
+        .container { max-width: 1000px; margin: 30px auto; padding: 0 20px; }
+        .menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 25px; }
+
+        /* Menu Card */
+        .card { background: white; border-radius: 15px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05); transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); }
+        .card-img { width: 100%; height: 200px; background: #eee; object-fit: cover; }
+        .card-content { padding: 20px; }
+        .card-title { font-size: 20px; font-weight: bold; margin-bottom: 10px; }
+        .card-desc { font-size: 14px; color: #666; line-height: 1.5; margin-bottom: 15px; }
+        .card-price { font-size: 18px; color: var(--primary); font-weight: bold; margin-bottom: 15px; }
+
+        /* Tombol WA */
+        .btn-wa { 
+            display: block; text-align: center; background: #25D366; color: white; 
+            text-decoration: none; padding: 12px; border-radius: 8px; font-weight: bold;
+            transition: 0.3s;
+        }
+        .btn-wa:hover { background: #128C7E; }
+
+        /* Footer */
+        footer { text-align: center; padding: 40px; color: #95a5a6; font-size: 12px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Maklin's Kitchen</h1>
+    <p>Cita Rasa Rumahan, Kualitas Restoran</p>
+</header>
+
+<div class="container">
+    <div class="menu-grid">
+        
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500" alt="Menu 1" class="card-img">
+            <div class="card-content">
+                <div class="card-title">Nasi Ulam Original</div>
+                <div class="card-desc">Nasi gurih beraroma daun pisang dengan isian cumi asin pedas yang melimpah dan bumbu rempah rahasia.</div>
+                <div class="card-price">Rp 12.000</div>
+                <a href="https://wa.me/6287888397424?text=Halo%20Maklin's%20Kitchen,%20saya%20mau%20pesan%20Nasi%20Ulam%20Original" class="btn-wa" target="_blank">Pesan via WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1603133872878-684f208fb84b?w=500" alt="Menu 2" class="card-img">
+            <div class="card-content">
+                <div class="card-title">Ayam Goreng Lengkuas</div>
+                <div class="card-desc">Ayam goreng empuk dengan taburan kremesan lengkuas yang gurih, disajikan dengan sambal korek.</div>
+                <div class="card-price">Rp 30.000</div>
+                <a href="https://wa.me/6287888397424?text=Halo%20Maklin's%20Kitchen,%20saya%20mau%20pesan%20Ayam%20Goreng%20Lengkuas" class="btn-wa" target="_blank">Pesan via WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=500" alt="Menu 3" class="card-img">
+            <div class="card-content">
+                <div class="card-title">Tumis Bunga Pepaya</div>
+                <div class="card-desc">Tumisan bunga pepaya segar yang tidak pahit, dimasak dengan teri medan dan irisan cabai.</div>
+                <div class="card-price">Rp 15.000</div>
+                <a href="https://wa.me/6287888397424?text=Halo%20Maklin's%20Kitchen,%20saya%20mau%20pesan%20Tumis%20Bunga%20Pepaya" class="btn-wa" target="_blank">Pesan via WhatsApp</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    &copy; 2024 Maklin's Kitchen. Dibuat dengan cinta.
+</footer>
+
+</body>
+</html>
